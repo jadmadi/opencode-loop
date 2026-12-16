@@ -1,12 +1,13 @@
 {
   "name": "opencode-loop",
-  "version": "2026.10.1",
-  "builtUnder": "2.1.4",
+  "version": "2026.12.0",
+  "builtUnder": "2.5.1",
   "description": "OpenCode V2 plugin that runs a prompt on a fixed cadence",
   "type": "module",
   "license": "AGPL-3.0-only",
   "scripts": {
-    "test": "bun test"
+    "test": "bun test",
+    "test:tear": "tear test loop.tear.ts --runs 200"
   },
   "exports": {
     ".": "./loop.ts"
@@ -23,5 +24,8 @@
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jadmadi/opencode-loop.git"
+  },
+  "devDependencies": {
+    "@anomaly/tear": "^0.3.1"
   }
 }
